@@ -8,7 +8,7 @@ const Projects = ({ projects }) => (
         title="Selected work"
         description="A snapshot of the products and interfaces I&apos;ve helped build."
       />
-      <div className="grid gap-6 lg:grid-cols-2">
+      <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:gap-6">
         {projects.map((project) => (
           <div key={project.name} className="glass shine transition hover:-translate-y-1">
             <h3 className="text-xl font-semibold text-white">{project.name}</h3>

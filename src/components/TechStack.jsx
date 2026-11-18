@@ -5,8 +5,7 @@ const TechStack = ({ techStack }) => (
     <div className="reveal glass">
       <SectionTitle
         eyebrow="Tech Stack"
-        title="Libraries I use in production"
-        description="Grouped by focus area for clarity."
+        title="UI, state management, and APIs"
       />
       <div className="grid gap-8 md:grid-cols-2">
         <div>
@@ -20,7 +19,7 @@ const TechStack = ({ techStack }) => (
           </div>
         </div>
         <div>
-          <p className="text-sm uppercase tracking-widest text-slate-400">State &amp; Data</p>
+          <p className="text-sm uppercase tracking-widest text-slate-400">State &amp; API Integration</p>
           <div className="mt-4 flex flex-wrap gap-3">
             {techStack.stateData.map((item) => (
               <span key={item} className="chip text-base">

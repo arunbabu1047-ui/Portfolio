@@ -5,8 +5,7 @@ const Certifications = ({ certifications }) => (
     <div className="reveal glass">
       <SectionTitle
         eyebrow="Certifications"
-        title="Professional learning"
-        description="Focused training to strengthen full-stack and core programming fundamentals."
+        title="Professional training"
       />
       <div className="grid gap-6 sm:grid-cols-2">
         {certifications.map((cert) => (

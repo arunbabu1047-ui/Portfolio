@@ -1,107 +1,109 @@
 export const profile = {
   name: "Arun Babu",
-  role: "React Developer",
+  role: "React Frontend Developer",
   summary:
-    "I build modern, responsive web interfaces with clean code and a focus on usability. I have 1 year of professional experience delivering React applications with strong attention to detail.",
-  location: "India",
+    "I build responsive web applications with React, from logistics workflows and incident reporting forms to admin dashboards. My work includes reusable components, REST API integration, and frontend performance improvements.",
+  location: "Bangalore, India",
+  currentCompany: "Elyon IoT Pvt. Ltd.",
 };
 
 export const skills = [
-  "React JS",
-  "JavaScript",
+  "React.js",
+  "JavaScript (ES6+)",
   "HTML5",
   "CSS3",
-  "Bootstrap",
-  "Tailwind CSS",
+  "React Router",
+  "Responsive Web Design",
 ];
 
 export const experience = [
   {
     title: "React Developer",
-    company: "Nissi Software System",
-    period: "1 year experience",
+    company: profile.currentCompany,
+    period: "June 2026 – Present",
     points: [
-      "Built responsive web interfaces with React and Tailwind.",
-      "Collaborated with UI teams to deliver clean, modern layouts.",
-      "Focused on performance, accessibility, and cross-browser consistency.",
+      "Build responsive applications and reusable React components with Material UI, Tailwind CSS, and Bootstrap.",
+      "Integrate REST APIs with the Fetch API and manage component state and behavior with React Hooks.",
+      "Work with backend developers, QA engineers, and UI/UX designers to ship features, fix bugs, and improve responsiveness.",
+    ],
+  },
+  {
+    title: "React Developer",
+    company: "Nissi Software Solutions Pvt. Ltd.",
+    period: "March 2025 – May 2026",
+    points: [
+      "Developed responsive web applications and reusable interfaces with React.js, JavaScript, HTML5, CSS3, and Bootstrap.",
+      "Connected frontend features to backend services with the Fetch API and used React Hooks to manage component behavior.",
+      "Debugged frontend issues, improved performance, and collaborated with cross-functional teams on production releases.",
     ],
   },
 ];
 
 export const projects = [
   {
-    name: "Gutor",
+    name: "Logistics Management System",
     description:
-      "QHSE reporting platform with multi‑step incident workflows and audit forms. Supports incident categories like HSE, Quality, Near Miss, and Accident, with structured fields for date, location, and description. Includes loss capture, investigation inputs, and risk/severity matrix reference for consistent assessment. Dashboards and filters help teams track status, history, and follow‑up actions. Built for accuracy and speed using guided forms, validation, and clear data grouping across sections.",
-    stack: "React, Bootstrap, API integrations",
+      "Built responsive, reusable React components for logistics workflows. Integrated REST APIs for live data retrieval and updates, managed component state and behavior with React Hooks, and worked with senior developers to ship features and fix bugs.",
+    stack: "React.js, JavaScript, Material UI, React Hooks, REST APIs, Fetch API",
   },
   {
-    name: "Cabsat",
+    name: "Gutor Incident Management System",
     description:
-      "Event showcase website with agenda highlights, speaker grids, sponsor sections, and venue details. Built for fast navigation, clean sectioning, and a polished marketing presentation across desktop and mobile devices. Emphasis on clear content hierarchy, quick CTA access, and a consistent brand look. Designed to help visitors find key information within seconds through structured layouts and focused typography. Optimized to keep content sharp on smaller screens and maintain visual quality.",
-    stack: " HTML, CSS, JavaScript",
+      "Built a QHSE incident reporting interface with dynamic form fields and validation. Integrated APIs for report submission and retrieval, and implemented dashboards, filters, and incident status tracking.",
+    stack: "React.js, JavaScript, Bootstrap, REST APIs, Fetch API",
   },
   {
-    name: "SatExpo",
+    name: "ORB Admin Dashboard",
     description:
-      "Promotional expo site featuring sectioned storytelling, animated highlights, visitor information, and clear call‑to‑actions. Optimized for readability, consistent branding, and mobile‑first browsing. Designed to guide users through event value and registration details with minimal friction. Includes strong visual hierarchy and clear section breaks to keep long content readable. Built to be lightweight and fast while still feeling premium.",
-    stack: " HTML, CSS, JavaScript",
+      "Developed an admin dashboard with KPI cards and data tables backed by live API data. Added search, filtering, and pagination, and improved performance and responsiveness.",
+    stack: "React.js, Tailwind CSS, REST APIs",
   },
   {
-    name: "Digi Auth",
+    name: "CABSAT & SATEXPO",
     description:
-      "Authentication module with sign‑in, sign‑up, and password recovery flows, plus form validation and error handling. Emphasis on clean UX, accessibility, and responsive design across devices. Includes inline hints, clear error states, and consistent visual patterns. Focused on reducing user errors with readable inputs and step guidance. Ensures smooth form transitions and consistent success states.",
-    stack: "React, JavaScript, Bootstrap",
-  },
-  {
-    name: "ORB",
-    description:
-      "Interactive dashboard suite featuring KPI cards, trend panels, and quick‑filter components. Designed for fast insight scanning, clean data hierarchy, and responsive layouts. Focused on readability and quick decision making with compact data blocks. Prioritizes spacing, contrast, and alignment to keep metrics understandable at a glance. Built to scale from small dashboards to dense analytics pages.",
-    stack: "React, Tailwind, API integrations",
-  },
-  {
-    name: "IME",
-    description:
-      "Form‑heavy workflow system with dynamic sections, validations, and summary views. Built for daily operational use with accessibility, performance, and consistent UI patterns. Supports complex data entry with step clarity, error prevention, and structured outputs. Designed to reduce rework by highlighting required fields and keeping progress visible. Optimized for speed so teams can complete long forms without friction.",
-    stack: "React, Tailwind",
+      "Maintained event and exhibition websites by updating schedules, speaker profiles, and venue information. Updated HTML and CSS layouts and fixed display issues across desktop and mobile devices.",
+    stack: "HTML5, CSS3",
   },
 ];
 
 export const education = [
   {
-    degree: "MCA",
+    degree: "Master of Computer Applications (MCA)",
     school: "AVC College of Engineering",
+    period: "2021 – 2023",
+    cgpa: "6.9",
   },
   {
-    degree: "BCA",
+    degree: "Bachelor of Computer Applications (BCA)",
     school: "AVC College (Autonomous)",
+    period: "2018 – 2021",
+    cgpa: "7",
   },
 ];
 
-export const tools = ["VS Code", "Git", "Postman", "Figma", "Chrome DevTools"];
+export const tools = ["Git", "GitHub", "VS Code", "Postman", "Chrome DevTools", "Figma"];
 
 export const certifications = [
   {
-    name: "Java Full Stack",
-    issuer: "Greens Technology, Chennai",
-  },
-  {
-    name: "C, C++",
-    issuer: "CSC, Mayiladuthurai",
+    name: "Java Full Stack Development",
+    issuer: "Greens Technology",
   },
 ];
 
 export const languages = ["Tamil", "English"];
 
 export const techStack = {
-  uiStyling: [
-    "Bootstrap 5",
-    "React Bootstrap",
-    "Bootstrap Icons",
-    "Remixicon",
-    "Framer Motion",
+  uiStyling: ["Material UI (MUI)", "Tailwind CSS", "Bootstrap"],
+  stateData: [
+    "React Hooks",
+    "useState",
+    "useEffect",
+    "useRef",
+    "REST APIs",
+    "Fetch API",
+    "JSON",
+    "Async/Await",
   ],
-  stateData: ["Redux Toolkit", "React Redux", "Axios", "React Query Devtools"],
 };
 
 export const contacts = [
@@ -112,8 +114,8 @@ export const contacts = [
   },
   {
     label: "Phone",
-    value: "+91 7639771047",
-    href: "tel:+91 7639771047",
+    value: "+91 8870064429",
+    href: "tel:+918870064429",
   },
   {
     label: "LinkedIn",

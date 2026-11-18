@@ -8,11 +8,11 @@ const Contact = ({ contacts }) => (
         title="Let's build something together"
         description="Reach out for collaborations, freelance work, or full-time roles."
       />
-      <div className="grid gap-6 sm:grid-cols-3">
+      <div className="grid grid-cols-1 gap-4 md:grid-cols-3 lg:gap-6">
         {contacts.map((item) => (
           <div
             key={item.label}
-            className="rounded-2xl border border-white/10 bg-white/5 p-5"
+            className="rounded-2xl border border-white/10 bg-white/5 p-4 wrap-anywhere lg:p-5"
           >
             <p className="text-xs uppercase tracking-widest text-slate-400">
               {item.label}
@@ -32,31 +32,17 @@ const Contact = ({ contacts }) => (
           </div>
         ))}
       </div>
-      <div className="mt-10 flex flex-wrap items-center gap-4">
-        {/* <a
-          href="/resume-arun-babu.html"
-          className="rounded-full bg-white px-6 py-3 text-sm font-semibold text-slate-900 transition hover:bg-slate-100"
-          download
-        >
-          Download Resume (HTML)
-        </a> */}
-        {/* <a
-          href="/resume-arun-babu.doc"
-          className="rounded-full bg-white/10 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/20"
-          download
-        >
-          Download Resume (Word)
-        </a> */}
+      <div className="mt-6 grid grid-cols-1 gap-3 text-center sm:mt-10 sm:flex sm:flex-wrap sm:items-center sm:gap-4">
         <a
           href="/Arun-Resume.pdf"
-          className="rounded-full bg-white/10 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/20"
+          className="inline-flex min-h-11 items-center justify-center rounded-full bg-white/10 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/20"
           download
         >
           Download Resume (PDF)
         </a>
         <a
           href="mailto:arunbabu1047@gmail.com?subject=Schedule%20a%20Call"
-          className="rounded-full border border-white/20 px-6 py-3 text-sm font-semibold text-white transition hover:border-white/40"
+          className="inline-flex min-h-11 items-center justify-center rounded-full border border-white/20 px-6 py-3 text-sm font-semibold text-white transition hover:border-white/40"
         >
           Schedule a Call
         </a>

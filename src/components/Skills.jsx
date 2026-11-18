@@ -5,8 +5,7 @@ const Skills = ({ skills }) => (
     <div className="reveal">
       <SectionTitle
         eyebrow="Skills"
-        title="Frontend stack built for modern products"
-        description="Core technologies I use to craft pixel-accurate, scalable interfaces."
+        title="Core frontend skills"
       />
       <div className="flex flex-wrap gap-3">
         {skills.map((skill) => (

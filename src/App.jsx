@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect } from 'react'
 import {
   certifications,
   contacts,
@@ -26,15 +26,15 @@ import TechStack from './components/TechStack'
 import Tools from './components/Tools'
 
 function App() {
-  const [showIntro, setShowIntro] = useState(true)
-
   useEffect(() => {
-    if (window.location.hash) {
-      history.replaceState(null, '', window.location.pathname)
-    }
-    window.scrollTo({ top: 0, left: 0, behavior: 'auto' })
-    const timer = setTimeout(() => setShowIntro(false), 1600)
     const elements = document.querySelectorAll('.reveal')
+    const section = document.getElementById(window.location.hash.slice(1))
+    section?.scrollIntoView({ behavior: 'instant' })
+
+    if (!('IntersectionObserver' in window)) {
+      elements.forEach((element) => element.classList.add('is-visible'))
+      return
+    }
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -44,40 +44,25 @@ function App() {
           }
         })
       },
-      { threshold: 0.2 },
     )
 
     elements.forEach((el) => observer.observe(el))
 
-    return () => {
-      clearTimeout(timer)
-      observer.disconnect()
-    }
+    return () => observer.disconnect()
   }, [])
 
   return (
-    <div className="relative min-h-screen overflow-hidden">
-      {/* <div className={`intro-screen ${showIntro ? 'is-active' : 'is-done'}`}>
-        <div className="intro-panther">
-          <div className="panther-glow" />
-          <div className="panther-mask">
-            <div className="mask-eye left" />
-            <div className="mask-eye right" />
-            <div className="mask-line mid" />
-            <div className="mask-line lower" />
-          </div>
-          <p className="panther-title">Arun Babu</p>
-          <p className="panther-sub">React Developer</p>
-        </div>
-      </div> */}
-      <div className="background-grid" />
-      <div className="pointer-events-none absolute left-0 top-0 h-[500px] w-[500px] -translate-x-1/3 -translate-y-1/3 rounded-full bg-cyan-400/20 blur-[120px]" />
-      <div className="pointer-events-none absolute bottom-0 right-0 h-[520px] w-[520px] translate-x-1/4 translate-y-1/3 rounded-full bg-amber-300/20 blur-[140px]" />
-      <div className="orbit pointer-events-none left-1/2 top-32 -translate-x-1/2 opacity-30" />
-      <div className="orbit pointer-events-none right-[-260px] top-1/2 opacity-20" />
+    <div className="relative min-h-screen">
+      <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+        <div className="background-grid" />
+        <div className="absolute left-0 top-0 size-[min(500px,100vw)] -translate-x-1/3 -translate-y-1/3 rounded-full bg-cyan-400/20 blur-[120px]" />
+        <div className="absolute bottom-0 right-0 size-[min(520px,100vw)] translate-x-1/4 translate-y-1/3 rounded-full bg-amber-300/20 blur-[140px]" />
+        <div className="orbit left-1/2 top-32 hidden -translate-x-1/2 opacity-30 sm:block" />
+        <div className="orbit right-[-260px] top-1/2 hidden opacity-20 lg:block" />
+      </div>
 
       <Header name={profile.name} />
-      <Hero profile={profile} />
+      <Hero profile={profile} projectCount={projects.length} />
       <About />
       <Skills skills={skills} />
       <Experience experience={experience} />
