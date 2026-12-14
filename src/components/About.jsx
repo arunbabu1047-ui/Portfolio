@@ -1,31 +1,24 @@
 import SectionTitle from './SectionTitle'
 
-const About = () => (
-  <section id="about" className="section">
-    <div className="reveal glass">
-      <SectionTitle
-        eyebrow="About"
-        title="Frontend development for business applications"
-        description="I work with backend developers, QA engineers, and designers to turn business requirements into interfaces people can use on desktop and mobile."
-      />
-      <div className="grid grid-cols-1 gap-4 text-sm text-slate-300 md:grid-cols-3 lg:gap-6">
-        <div className="rounded-2xl border border-white/10 bg-white/5 p-5">
-          <p className="text-white">Reusable Components</p>
-          <p className="mt-2">
-            Building shared React components for forms, dashboards, and operational tools.
-          </p>
+const About = ({ education, certifications, languages }) => (
+  <section id="about" className="section section-about">
+    <div className="container">
+      <SectionTitle number="04" eyebrow="About" title="A bit more about me." />
+      <div className="about-grid">
+        <div className="about-intro" data-reveal>
+          <p>I turn business requirements into interfaces people can use comfortably on desktop and mobile. My work spans reusable React components, API integration, and frontend debugging.</p>
+          <p>I enjoy collaborating across design, backend, and QA to make the details of a product feel considered.</p>
+          <div className="language-line"><span>Languages</span><strong>{languages.join(' · ')}</strong></div>
         </div>
-        <div className="rounded-2xl border border-white/10 bg-white/5 p-5">
-          <p className="text-white">API Integration</p>
-          <p className="mt-2">
-            Connecting interfaces to backend services so users can retrieve and update records.
-          </p>
-        </div>
-        <div className="rounded-2xl border border-white/10 bg-white/5 p-5">
-          <p className="text-white">Frontend Performance</p>
-          <p className="mt-2">
-            Debugging UI issues and improving how pages respond across devices.
-          </p>
+        <div className="credentials" data-reveal>
+          <div className="credential-block">
+            <h3>Education</h3>
+            {education.map((item) => <div className="credential" key={item.degree}><div><strong>{item.degree}</strong><span>{item.school} · CGPA {item.cgpa}</span></div><span>{item.period}</span></div>)}
+          </div>
+          <div className="credential-block">
+            <h3>Certification</h3>
+            {certifications.map((item) => <div className="credential" key={item.name}><div><strong>{item.name}</strong><span>{item.issuer}</span></div></div>)}
+          </div>
         </div>
       </div>
     </div>

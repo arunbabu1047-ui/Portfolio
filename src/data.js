@@ -42,24 +42,28 @@ export const experience = [
 export const projects = [
   {
     name: "Logistics Management System",
+    category: "Operations platform",
     description:
       "Built responsive, reusable React components for logistics workflows. Integrated REST APIs for live data retrieval and updates, managed component state and behavior with React Hooks, and worked with senior developers to ship features and fix bugs.",
     stack: "React.js, JavaScript, Material UI, React Hooks, REST APIs, Fetch API",
   },
   {
     name: "Gutor Incident Management System",
+    category: "QHSE platform",
     description:
       "Built a QHSE incident reporting interface with dynamic form fields and validation. Integrated APIs for report submission and retrieval, and implemented dashboards, filters, and incident status tracking.",
     stack: "React.js, JavaScript, Bootstrap, REST APIs, Fetch API",
   },
   {
     name: "ORB Admin Dashboard",
+    category: "Admin dashboard",
     description:
       "Developed an admin dashboard with KPI cards and data tables backed by live API data. Added search, filtering, and pagination, and improved performance and responsiveness.",
     stack: "React.js, Tailwind CSS, REST APIs",
   },
   {
     name: "CABSAT & SATEXPO",
+    category: "Event websites",
     description:
       "Maintained event and exhibition websites by updating schedules, speaker profiles, and venue information. Updated HTML and CSS layouts and fixed display issues across desktop and mobile devices.",
     stack: "HTML5, CSS3",

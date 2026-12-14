@@ -1,54 +1,19 @@
-import SectionTitle from "./SectionTitle";
-
 const Contact = ({ contacts }) => (
-  <section id="contact" className="section">
-    <div className="reveal glass shine">
-      <SectionTitle
-        eyebrow="Contact"
-        title="Let's build something together"
-        description="Reach out for collaborations, freelance work, or full-time roles."
-      />
-      <div className="grid grid-cols-1 gap-4 md:grid-cols-3 lg:gap-6">
-        {contacts.map((item) => (
-          <div
-            key={item.label}
-            className="rounded-2xl border border-white/10 bg-white/5 p-4 wrap-anywhere lg:p-5"
-          >
-            <p className="text-xs uppercase tracking-widest text-slate-400">
-              {item.label}
-            </p>
-            {item.href ? (
-              <a
-                href={item.href}
-                target="_blank"
-                rel="noreferrer"
-                className="mt-3 block text-sm text-cyan-300 underline-offset-4 transition hover:text-cyan-200 hover:underline"
-              >
-                {item.value}
-              </a>
-            ) : (
-              <p className="mt-3 text-sm text-white">{item.value}</p>
-            )}
-          </div>
-        ))}
+  <section id="contact" className="section section-contact">
+    <div className="container contact-inner">
+      <div data-reveal>
+        <p className="contact-kicker">05 / Let’s connect</p>
+        <h2>Have something <em>in mind?</em></h2>
+        <p>For frontend roles, projects, or a conversation about building better web interfaces, I’d be glad to hear from you.</p>
+        <a className="contact-email" href={contacts[0].href}>{contacts[0].value} <span aria-hidden="true">↗</span></a>
       </div>
-      <div className="mt-6 grid grid-cols-1 gap-3 text-center sm:mt-10 sm:flex sm:flex-wrap sm:items-center sm:gap-4">
-        <a
-          href="/Arun-Resume.pdf"
-          className="inline-flex min-h-11 items-center justify-center rounded-full bg-white/10 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/20"
-          download
-        >
-          Download Resume (PDF)
-        </a>
-        <a
-          href="mailto:arunbabu1047@gmail.com?subject=Schedule%20a%20Call"
-          className="inline-flex min-h-11 items-center justify-center rounded-full border border-white/20 px-6 py-3 text-sm font-semibold text-white transition hover:border-white/40"
-        >
-          Schedule a Call
-        </a>
+      <div className="contact-links" data-reveal>
+        <p>Find me elsewhere</p>
+        {contacts.slice(1).map((item) => <a key={item.label} href={item.href} {...(item.href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}><span>{item.label}</span><span>{item.value}</span><span aria-hidden="true">↗</span></a>)}
+        <a href="/Arun-Resume.pdf" download><span>Resume</span><span>Download PDF</span><span aria-hidden="true">↓</span></a>
       </div>
     </div>
   </section>
-);
+)
 
-export default Contact;
+export default Contact

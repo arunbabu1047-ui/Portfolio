@@ -1,24 +1,18 @@
 import SectionTitle from './SectionTitle'
 
 const Experience = ({ experience }) => (
-  <section id="experience" className="section">
-    <div className="reveal glass">
-      <SectionTitle
-        eyebrow="Experience"
-        title="Professional experience"
-      />
-      <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:gap-6">
-        {experience.map((item) => (
-          <div key={item.company} className="rounded-2xl border border-white/10 bg-white/5 p-4 sm:p-6">
-            <p className="text-sm text-slate-400">{item.period}</p>
-            <h3 className="mt-3 text-xl font-semibold text-white">{item.title}</h3>
-            <p className="mt-1 text-sm text-cyan-300">{item.company}</p>
-            <ul className="mt-4 list-disc space-y-2 pl-5 text-sm text-slate-300">
-              {item.points.map((point) => (
-                <li key={point}>{point}</li>
-              ))}
-            </ul>
-          </div>
+  <section id="experience" className="section section-experience">
+    <div className="container">
+      <SectionTitle number="02" eyebrow="Experience" title="Where I’ve worked." description="Building responsive products with designers, backend developers, and QA teams." />
+      <div className="timeline">
+        {experience.map((item, index) => (
+          <article className="timeline-item" key={item.company} data-reveal>
+            <div className="timeline-marker" aria-hidden="true">0{index + 1}</div>
+            <div className="timeline-content">
+              <div className="timeline-head"><div><h3>{item.title}</h3><p>{item.company}</p></div><span>{item.period}</span></div>
+              <ul>{item.points.map((point) => <li key={point}>{point}</li>)}</ul>
+            </div>
+          </article>
         ))}
       </div>
     </div>
