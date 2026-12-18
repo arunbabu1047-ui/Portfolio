@@ -45,7 +45,7 @@ const Skills = ({ skills, techStack, tools }) => {
   return (
     <section id="expertise" className="section section-expertise">
       <div className="container">
-        <SectionTitle number="03" eyebrow="Expertise" title="The tools behind the work." description="A practical frontend toolkit for building, connecting, and refining web applications." />
+        <SectionTitle number="04" eyebrow="Expertise" title="The tools behind the work." description="A practical frontend toolkit for building, connecting, and refining web applications." />
         <div className="skill-grid">
           {groups.map((group, index) => (
             <div className="skill-group" key={group.title} data-reveal>
